@@ -1,342 +1,310 @@
-
-
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ahmed Abdulqawi - Mechatronics Engineering Student Portfolio">
+  <meta name="description" content="Ahmed Abdulqawi — Mechatronics Engineering student portfolio, projects, skills and academic journey.">
+  <meta name="theme-color" content="#0b1220">
   <title>Ahmed Abdulqawi | Engineering Portfolio</title>
-
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
+    :root {
+      --bg:#0b1220; --surface:#121f33; --surface2:#172941; --text:#edf4fb;
+      --muted:#b5c3d4; --accent:#55c8e8; --accent2:#1699bd; --line:#2a405a;
+      --shadow:0 16px 45px rgba(0,0,0,.18);
     }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: #0b1220;
-      color: #e8edf5;
-      line-height: 1.7;
+    html[data-theme="light"] {
+      --bg:#f3f7fb; --surface:#ffffff; --surface2:#eaf2f8; --text:#142338;
+      --muted:#526477; --accent:#087fa3; --accent2:#087fa3; --line:#d6e1eb;
+      --shadow:0 14px 38px rgba(24,52,78,.09);
     }
-
-    header {
-      background: #111c30;
-      padding: 18px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-      border-bottom: 1px solid #26364e;
-    }
-
-    .logo {
-      color: #55c8e8;
-      font-size: 22px;
-      font-weight: bold;
-    }
-
-    nav a {
-      color: #e8edf5;
-      text-decoration: none;
-      margin: 0 8px;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #55c8e8;
-    }
-
-    .hero {
-      .profile-photo {
-  width: 155px;
-  height: 155px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 4px solid #55c8e8;
-  margin-bottom: 22px;
-  box-shadow: 0 0 25px #1599bd55;
-      }
-      padding: 90px 8%;
-      text-align: center;
-      background: linear-gradient(135deg, #111c30, #102c42);
-    }
-
-    .hero .tag {
-      color: #55c8e8;
-      letter-spacing: 2px;
-      font-size: 13px;
-      font-weight: bold;
-    }
-
-    .hero h1 {
-      font-size: clamp(32px, 6vw, 52px);
-      margin: 18px 0;
-    }
-
-    .hero h1 span {
-      color: #55c8e8;
-    }
-
-    .hero p {
-      max-width: 700px;
-      margin: auto;
-      color: #b9c6d8;
-      font-size: 17px;
-    }
-
-    .button {
-      display: inline-block;
-      margin-top: 28px;
-      padding: 12px 25px;
-      background: #1599bd;
-      color: white;
-      text-decoration: none;
-      border-radius: 7px;
-      font-weight: bold;
-    }
-
-    section {
-      padding: 65px 8%;
-    }
-
-    .section-title {
-      color: #55c8e8;
-      font-size: 28px;
-      margin-bottom: 25px;
-      border-bottom: 2px solid #26364e;
-      padding-bottom: 10px;
-    }
-
-    .about p {
-      color: #c2ccda;
-      max-width: 900px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: #142239;
-      border: 1px solid #293c57;
-      border-radius: 12px;
-      padding: 23px;
-      transition: 0.3s;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: #55c8e8;
-    }
-
-    .card h3 {
-      color: #55c8e8;
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: #c2ccda;
-      font-size: 15px;
-    }
-
-    .skills span {
-      display: inline-block;
-      background: #19334b;
-      color: #8ce1f5;
-      padding: 9px 15px;
-      margin: 6px;
-      border-radius: 6px;
-      border: 1px solid #31516b;
-    }
-
-    .education p, .contact p {
-      color: #c2ccda;
-      margin: 8px 0;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      background: #111c30;
-      color: #9eafc4;
-      border-top: 1px solid #26364e;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      nav a {
-        display: inline-block;
-        margin: 5px;
-      }
-
-      .hero {
-        padding: 65px 6%;
-      }
-
-      section {
-        padding: 45px 6%;
-      }
-    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Arial,Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;transition:background .25s,color .25s}
+    a{color:var(--accent)}
+    .container{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav-wrap{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:800;color:var(--accent);font-size:1.12rem;text-decoration:none;white-space:nowrap}
+    nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    nav a{text-decoration:none;color:var(--text);font-size:.92rem}
+    nav a:hover{color:var(--accent)}
+    .actions{display:flex;gap:8px}
+    .tool-btn{border:1px solid var(--line);background:var(--surface2);color:var(--text);padding:8px 11px;border-radius:9px;cursor:pointer;font-weight:700}
+    .hero{padding:76px 0 84px;background:radial-gradient(circle at 50% 20%,rgba(45,160,194,.16),transparent 45%),linear-gradient(135deg,var(--surface),var(--bg))}
+    .hero-inner{display:grid;grid-template-columns:220px 1fr;align-items:center;gap:46px;max-width:900px;margin:auto}
+    .portrait-wrap{width:210px;height:250px;border-radius:28px;overflow:hidden;border:3px solid var(--accent);box-shadow:0 15px 42px rgba(22,153,189,.2);background:var(--surface2)}
+    .portrait-wrap img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+    .eyebrow{color:var(--accent);font-weight:800;letter-spacing:2.5px;font-size:.78rem;text-transform:uppercase}
+    h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.15;margin:13px 0}
+    .hero p{font-size:1.12rem;color:var(--muted);max-width:680px}
+    .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:9px;text-decoration:none;font-weight:700;background:var(--accent2);color:white;border:1px solid var(--accent2)}
+    .btn.secondary{background:transparent;color:var(--accent);border-color:var(--accent)}
+    section{padding:65px 0}
+    .section-head{margin-bottom:25px}
+    .section-head h2{font-size:1.8rem;color:var(--accent);margin-bottom:5px}
+    .section-head p{color:var(--muted)}
+    .panel,.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:23px;box-shadow:var(--shadow)}
+    .panel p{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+    .card h3{color:var(--accent);font-size:1.08rem;margin-bottom:9px}
+    .card p,.card li{color:var(--muted);font-size:.96rem}
+    .card ul{padding-inline-start:20px;margin-top:8px}
+    .tag-list{display:flex;flex-wrap:wrap;gap:9px}
+    .tag{padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--text);font-size:.9rem}
+    .timeline{display:grid;gap:15px}
+    .timeline-item{border-inline-start:3px solid var(--accent);padding:4px 0 4px 17px}
+    [dir="rtl"] .timeline-item{padding:4px 17px 4px 0}
+    .timeline-item h3{margin-bottom:4px}
+    .timeline-item p{color:var(--muted)}
+    .note{border:1px dashed var(--accent);border-radius:12px;padding:14px 16px;color:var(--muted);background:var(--surface2);margin-top:18px}
+    .contact-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);text-align:center;font-size:.9rem}
+    .small{font-size:.84rem;color:var(--muted)}
+    @media(max-width:820px){.nav-wrap{padding:12px 0;align-items:flex-start;flex-direction:column}.nav-bottom{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px}nav{gap:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.hero{padding:48px 0 58px}.hero-inner{grid-template-columns:1fr;text-align:center;gap:24px}.portrait-wrap{margin:auto;width:180px;height:215px}.hero p{margin:auto}.hero-buttons{justify-content:center}section{padding:48px 0}.grid{grid-template-columns:1fr}.nav-bottom{align-items:flex-start;flex-direction:column}nav{gap:9px 14px}nav a{font-size:.85rem}.actions{position:absolute;right:5%;top:14px}[dir="rtl"] .actions{right:auto;left:5%}}
   </style>
 </head>
-
 <body>
-
-  <header>
-    <div class="logo">AA | Engineering</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <div class="hero">
-    <img src="profile-photo.webp" alt="Ahmed Abdulqawi" class="profile-photo">
-    <div class="tag">ENGINEERING PORTFOLIO</div>
-    <h1>Ahmed <span>Abdulqawi</span></h1>
-    <p>
-      Mechatronics Engineering Student | Interested in Robotics,
-      Electronics, Programming and Intelligent Systems.
-    </p>
-    <a class="button" href="#projects">Explore My Projects</a>
+<header>
+  <div class="container nav-wrap">
+    <a class="brand" href="#home">AA | Engineering</a>
+    <div class="nav-bottom">
+      <nav>
+        <a href="#about" data-en="About" data-ar="نبذة عني">About</a>
+        <a href="#journey" data-en="Journey" data-ar="رحلتي">Journey</a>
+        <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="#robotics" data-en="Interests" data-ar="اهتماماتي">Interests</a>
+        <a href="#certificates" data-en="Certificates" data-ar="الشهادات">Certificates</a>
+        <a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a>
+      </nav>
+      <div class="actions">
+        <button class="tool-btn" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+        <button class="tool-btn" id="themeBtn" type="button" aria-label="Switch theme">☀️</button>
+      </div>
+    </div>
   </div>
+</header>
 
-  <section class="about" id="about">
-    <h2 class="section-title">About Me</h2>
-    <p>
-      I am a Mechatronics Engineering student at Taiz University
-      in Yemen. I am interested in engineering, robotics,
-      electronics and software development.
-      <br><br>
-      My academic journey has been affected by the difficult
-      circumstances and war in Taiz. I successfully completed
-      two academic years and progressed to the third year.
-      Despite interruptions to my university studies and
-      internet access, I continue to develop my knowledge
-      through independent learning and personal projects.
-      <br><br>
-      My ambition is to develop useful engineering solutions
-      and contribute to the progress of my community.
-    </p>
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="portrait-wrap"><img src="profile-photo.webp" alt="Portrait of Ahmed Abdulqawi"></div>
+      <div>
+        <div class="eyebrow" data-en="Mechatronics Engineering Portfolio" data-ar="الملف المهني لهندسة الميكاترونكس">Mechatronics Engineering Portfolio</div>
+        <h1>Ahmed <span style="color:var(--accent)">Abdulqawi</span></h1>
+        <p data-en="Mechatronics Engineering student at Taiz University, interested in robotics, electronics, programming and intelligent systems."
+           data-ar="طالب هندسة ميكاترونكس في جامعة تعز، مهتم بالروبوتات والإلكترونيات والبرمجة والأنظمة الذكية.">
+          Mechatronics Engineering student at Taiz University, interested in robotics, electronics, programming and intelligent systems.
+        </p>
+        <div class="hero-buttons">
+          <a class="btn" href="#projects" data-en="Explore Projects" data-ar="استعرض المشاريع">Explore Projects</a>
+          <a class="btn secondary" href="Ahmed_Abdulqawi_CV.pdf" target="_blank" rel="noopener" data-en="View CV (PDF)" data-ar="عرض السيرة الذاتية">View CV (PDF)</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="education" id="education">
-    <h2 class="section-title">Education</h2>
-
-    <div class="card">
-      <h3>Taiz University</h3>
-      <p>Faculty of Engineering and Information Technology</p>
-      <p>Department: Mechatronics Engineering</p>
-      <p>Completed two academic years; progressed to the third year.</p>
+  <section id="about">
+    <div class="container">
+      <div class="section-head"><h2 data-en="About Me" data-ar="نبذة عني">About Me</h2></div>
+      <div class="panel">
+        <p data-en="I am a Mechatronics Engineering student at the Faculty of Engineering and Information Technology, Taiz University. I am interested in applying engineering principles to practical problems through simulation, electronics and software. I have completed two academic years and progressed to the third year. My studies were interrupted by the difficult conditions in Taiz; I continue to learn independently and develop my technical skills."
+           data-ar="أنا طالب هندسة ميكاترونكس في كلية الهندسة وتكنولوجيا المعلومات بجامعة تعز. أهتم بتطبيق المبادئ الهندسية على المشكلات العملية من خلال المحاكاة والإلكترونيات والبرمجيات. أكملت عامين دراسيين وانتقلت إلى المستوى الثالث، ثم توقفت الدراسة الجامعية بسبب الظروف الصعبة في تعز. أواصل التعلم الذاتي وتطوير مهاراتي التقنية.">
+          I am a Mechatronics Engineering student at the Faculty of Engineering and Information Technology, Taiz University. I am interested in applying engineering principles to practical problems through simulation, electronics and software. I have completed two academic years and progressed to the third year. My studies were interrupted by the difficult conditions in Taiz; I continue to learn independently and develop my technical skills.
+        </p>
+      </div>
     </div>
+  </section>
 
-    <br>
-
-    <div class="card">
-      <h3>Al-Noor School</h3>
-      <p>Taiz, Yemen | 2022–2023</p>
-      <p>Scientific Section</p>
-      <p>High School Average: 81.13%</p>
+  <section id="journey">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-en="Academic Journey" data-ar="رحلتي الأكاديمية">Academic Journey</h2>
+        <p data-en="Education and continued learning." data-ar="التعليم ومواصلة التعلم.">Education and continued learning.</p>
+      </div>
+      <div class="panel timeline">
+        <div class="timeline-item">
+          <h3 data-en="Taiz University — Mechatronics Engineering" data-ar="جامعة تعز — هندسة الميكاترونكس">Taiz University — Mechatronics Engineering</h3>
+          <p data-en="Faculty of Engineering and Information Technology. Completed two academic years and progressed to the third year. University study was interrupted by the difficult circumstances in Taiz."
+             data-ar="كلية الهندسة وتكنولوجيا المعلومات. أكملت عامين دراسيين وانتقلت إلى المستوى الثالث. توقفت الدراسة الجامعية بسبب الظروف الصعبة في تعز.">
+            Faculty of Engineering and Information Technology. Completed two academic years and progressed to the third year. University study was interrupted by the difficult circumstances in Taiz.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3 data-en="Al-Noor School — Secondary School Certificate" data-ar="مدرسة النور — شهادة الثانوية العامة">Al-Noor School — Secondary School Certificate</h3>
+          <p data-en="Taiz, Yemen | Academic year 2022–2023 | Scientific section | Final average: 81.13%."
+             data-ar="تعز، اليمن | العام الدراسي 2022–2023 | القسم العلمي | المعدل النهائي: 81.13٪.">
+            Taiz, Yemen | Academic year 2022–2023 | Scientific section | Final average: 81.13%.
+          </p>
+        </div>
+        <div class="timeline-item">
+          <h3 data-en="Independent Learning" data-ar="التعلم الذاتي">Independent Learning</h3>
+          <p data-en="Continuing to strengthen knowledge in engineering simulation, electronics, programming and English."
+             data-ar="مواصلة تطوير المعرفة في المحاكاة الهندسية والإلكترونيات والبرمجة واللغة الإنجليزية.">
+            Continuing to strengthen knowledge in engineering simulation, electronics, programming and English.
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="projects">
-    <h2 class="section-title">Projects & Practical Work</h2>
-
-    <div class="cards">
-      <div class="card">
-        <h3>MATLAB Simulations</h3>
-        <p>
-          Personal engineering simulation projects using MATLAB
-          to explore engineering concepts and solve technical problems.
+    <div class="container">
+      <div class="section-head">
+        <h2 data-en="Projects & Practical Work" data-ar="المشاريع والأعمال التطبيقية">Projects & Practical Work</h2>
+        <p data-en="Selected personal and learning projects. More details and screenshots can be added as each project is documented."
+           data-ar="نماذج من المشاريع الشخصية ومشاريع التعلم. يمكن إضافة تفاصيل وصور أكثر عند توثيق كل مشروع.">
+          Selected personal and learning projects. More details and screenshots can be added as each project is documented.
         </p>
       </div>
-
-      <div class="card">
-        <h3>NI Multisim</h3>
-        <p>
-          Electrical circuit design and simulation, including
-          electronics and advanced circuit exercises.
-        </p>
+      <div class="grid">
+        <article class="card">
+          <h3>MATLAB</h3>
+          <p data-en="Personal engineering simulation exercises exploring mathematical models, engineering calculations and simulation results."
+             data-ar="تمارين ومشاريع محاكاة هندسية شخصية لاستكشاف النماذج الرياضية والحسابات الهندسية ونتائج المحاكاة.">
+            Personal engineering simulation exercises exploring mathematical models, engineering calculations and simulation results.
+          </p>
+          <p class="small" style="margin-top:12px" data-en="Tools: MATLAB" data-ar="الأداة: MATLAB">Tools: MATLAB</p>
+        </article>
+        <article class="card">
+          <h3>NI Multisim</h3>
+          <p data-en="Personal electrical and electronics circuit design and simulation practice, including analysis of circuit behaviour."
+             data-ar="تطبيقات شخصية في تصميم ومحاكاة الدوائر الكهربائية والإلكترونية، مع تحليل سلوك الدوائر.">
+            Personal electrical and electronics circuit design and simulation practice, including analysis of circuit behaviour.
+          </p>
+          <p class="small" style="margin-top:12px" data-en="Tools: NI Multisim" data-ar="الأداة: NI Multisim">Tools: NI Multisim</p>
+        </article>
+        <article class="card">
+          <h3 data-en="Administrative Mobile Application" data-ar="تطبيق إداري للهواتف">Administrative Mobile Application</h3>
+          <p data-en="A personal application-development project using Android Studio and Flutter, intended to support administrative organization for individuals, students and institutions."
+             data-ar="مشروع تطوير تطبيق شخصي باستخدام Android Studio وFlutter، يهدف إلى دعم التنظيم الإداري للأفراد والطلاب والمؤسسات.">
+            A personal application-development project using Android Studio and Flutter, intended to support administrative organization for individuals, students and institutions.
+          </p>
+          <p class="small" style="margin-top:12px" data-en="Tools: Android Studio, Flutter" data-ar="الأدوات: Android Studio وFlutter">Tools: Android Studio, Flutter</p>
+        </article>
       </div>
+    </div>
+  </section>
 
-      <div class="card">
-        <h3>Administrative Application</h3>
-        <p>
-          Personal application development using Android Studio
-          and Flutter, with an interest in organizing information
-          and managing activities for individuals and institutions.
-        </p>
+  <section id="robotics">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-en="Engineering Interests" data-ar="اهتماماتي الهندسية">Engineering Interests</h2>
+        <p data-en="Areas I am interested in learning and exploring further." data-ar="مجالات أرغب في تعلمها واستكشافها بشكل أعمق.">Areas I am interested in learning and exploring further.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><h3 data-en="Robotics" data-ar="الروبوتات">Robotics</h3><p data-en="Robot mechanisms, sensors, actuators and practical automation concepts." data-ar="آليات الروبوتات والمستشعرات والمشغلات ومفاهيم الأتمتة العملية.">Robot mechanisms, sensors, actuators and practical automation concepts.</p></article>
+        <article class="card"><h3 data-en="Control Systems" data-ar="أنظمة التحكم">Control Systems</h3><p data-en="Understanding feedback, system response and control fundamentals." data-ar="فهم التغذية الراجعة واستجابة الأنظمة وأساسيات التحكم.">Understanding feedback, system response and control fundamentals.</p></article>
+        <article class="card"><h3 data-en="Intelligent Systems" data-ar="الأنظمة الذكية">Intelligent Systems</h3><p data-en="Exploring the connection between software, electronics and intelligent applications." data-ar="استكشاف الربط بين البرمجيات والإلكترونيات والتطبيقات الذكية.">Exploring the connection between software, electronics and intelligent applications.</p></article>
       </div>
     </div>
   </section>
 
   <section id="skills">
-    <h2 class="section-title">Technical Skills</h2>
-
-    <div class="skills">
-      <span>MATLAB</span>
-      <span>NI Multisim</span>
-      <span>AutoCAD</span>
-      <span>Android Studio</span>
-      <span>Flutter</span>
-      <span>Basic Programming</span>
-      <span>Electrical Circuits</span>
-      <span>Electronics</span>
-      <span>Engineering Mathematics</span>
-      <span>Problem Solving</span>
+    <div class="container">
+      <div class="section-head"><h2 data-en="Technical Skills" data-ar="المهارات التقنية">Technical Skills</h2></div>
+      <div class="panel tag-list">
+        <span class="tag">MATLAB</span><span class="tag">NI Multisim</span><span class="tag">AutoCAD</span>
+        <span class="tag">Android Studio</span><span class="tag">Flutter</span><span class="tag">Basic Programming</span>
+        <span class="tag" data-en="Electrical Circuits" data-ar="الدوائر الكهربائية">Electrical Circuits</span>
+        <span class="tag" data-en="Electronics Fundamentals" data-ar="أساسيات الإلكترونيات">Electronics Fundamentals</span>
+        <span class="tag" data-en="Engineering Mathematics" data-ar="الرياضيات الهندسية">Engineering Mathematics</span>
+      </div>
     </div>
   </section>
 
-  <section>
-    <h2 class="section-title">Courses & Languages</h2>
+  <section id="certificates">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-en="Certificates & Courses" data-ar="الشهادات والدورات">Certificates & Courses</h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3 data-en="English Language Institute Certificates" data-ar="شهادات معهد اللغة الإنجليزية">English Language Institute Certificates</h3>
+          <p data-en="Six English language institute certificates. Certificate images and exact course titles can be added here when available."
+             data-ar="ست شهادات من معهد لتعليم اللغة الإنجليزية. يمكن إضافة صور الشهادات والمسميات الدقيقة للدورات عند توفرها.">
+            Six English language institute certificates. Certificate images and exact course titles can be added here when available.
+          </p>
+        </article>
+        <article class="card">
+          <h3 data-en="Additional Training" data-ar="دورات إضافية">Additional Training</h3>
+          <p data-en="This section is ready for verified courses, workshops and training certificates."
+             data-ar="هذا القسم جاهز لإضافة الدورات وورش العمل وشهادات التدريب الموثقة.">
+            This section is ready for verified courses, workshops and training certificates.
+          </p>
+        </article>
+      </div>
+      <div class="note" data-en="Note: Only certificates actually earned should be displayed. Upload clear scans or photos to complete this section."
+           data-ar="ملاحظة: اعرض الشهادات التي حصلت عليها فعليًا فقط. ارفع صورًا واضحة أو نسخًا ممسوحة ضوئيًا لإكمال هذا القسم.">
+        Note: Only certificates actually earned should be displayed. Upload clear scans or photos to complete this section.
+      </div>
+    </div>
+  </section>
 
-    <div class="cards">
-      <div class="card">
-        <h3>English Courses</h3>
-        <p>
-          Completed six English language institute certificates.
+  <section id="cv">
+    <div class="container">
+      <div class="section-head"><h2 data-en="Curriculum Vitae" data-ar="السيرة الذاتية">Curriculum Vitae</h2></div>
+      <div class="panel">
+        <p data-en="Download my CV for a concise overview of my education, technical skills and personal projects."
+           data-ar="حمّل سيرتي الذاتية للاطلاع على ملخص تعليمي ومهاراتي التقنية ومشاريعي الشخصية.">
+          Download my CV for a concise overview of my education, technical skills and personal projects.
         </p>
-      </div>
-
-      <div class="card">
-        <h3>Languages</h3>
-        <p>Arabic: Native</p>
-        <p>English: Good understanding, reading and communication.</p>
+        <a class="btn" style="margin-top:16px" href="Ahmed_Abdulqawi_CV.pdf" target="_blank" rel="noopener" data-en="Open / Download CV (PDF)" data-ar="فتح / تحميل السيرة الذاتية PDF">Open / Download CV (PDF)</a>
       </div>
     </div>
   </section>
 
-  <section class="contact" id="contact">
-    <h2 class="section-title">Contact & Links</h2>
-    <p>Location: Taiz, Yemen</p>
-    <p>GitHub:
-      <a href="https://github.com/Ahmed20042005"
-         style="color:#55c8e8">
-        github.com/Ahmed20042005
-      </a>
-    </p>
+  <section id="contact">
+    <div class="container">
+      <div class="section-head"><h2 data-en="Contact" data-ar="التواصل">Contact</h2></div>
+      <div class="panel">
+        <p data-en="For academic opportunities, collaboration and professional enquiries:"
+           data-ar="للتواصل بشأن الفرص الأكاديمية والتعاون والاستفسارات المهنية:">
+          For academic opportunities, collaboration and professional enquiries:
+        </p>
+        <div class="contact-links">
+          <a class="btn secondary" href="mailto:ahmedabdulqawi46alg@gmail.com">Email</a>
+          <a class="btn secondary" href="https://github.com/Ahmed20042005" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <p class="small" style="margin-top:13px" data-en="Location: Taiz, Yemen" data-ar="الموقع: تعز، اليمن">Location: Taiz, Yemen</p>
+      </div>
+    </div>
   </section>
+</main>
 
-  <footer>
-    <p>© 2026 Ahmed Abdulqawi | Engineering Portfolio</p>
-    <p>Learning, Building and Creating for a Better Future.</p>
-  </footer>
+<footer>
+  <div class="container">© <span id="year"></span> Ahmed Abdulqawi · <span data-en="Engineering Portfolio" data-ar="الملف المهني الهندسي">Engineering Portfolio</span></div>
+</footer>
 
+<script>
+  const root = document.documentElement;
+  let language = "en";
+  const langBtn = document.getElementById("langBtn");
+  const themeBtn = document.getElementById("themeBtn");
+
+  function setLanguage(next) {
+    language = next;
+    document.querySelectorAll("[data-en][data-ar]").forEach(el => {
+      el.textContent = el.dataset[language];
+    });
+    root.lang = language === "ar" ? "ar" : "en";
+    root.dir = language === "ar" ? "rtl" : "ltr";
+    langBtn.textContent = language === "ar" ? "English" : "العربية";
+    document.title = language === "ar"
+      ? "أحمد عبدالقوي | الملف المهني الهندسي"
+      : "Ahmed Abdulqawi | Engineering Portfolio";
+  }
+
+  langBtn.addEventListener("click", () => setLanguage(language === "en" ? "ar" : "en"));
+
+  themeBtn.addEventListener("click", () => {
+    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    themeBtn.textContent = next === "dark" ? "☀️" : "🌙";
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>

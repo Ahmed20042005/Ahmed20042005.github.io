@@ -1,1 +1,332 @@
 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ahmed Abdulqawi - Mechatronics Engineering Student Portfolio">
+  <title>Ahmed Abdulqawi | Engineering Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1220;
+      color: #e8edf5;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #111c30;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      border-bottom: 1px solid #26364e;
+    }
+
+    .logo {
+      color: #55c8e8;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #e8edf5;
+      text-decoration: none;
+      margin: 0 8px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #55c8e8;
+    }
+
+    .hero {
+      padding: 90px 8%;
+      text-align: center;
+      background: linear-gradient(135deg, #111c30, #102c42);
+    }
+
+    .hero .tag {
+      color: #55c8e8;
+      letter-spacing: 2px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 52px);
+      margin: 18px 0;
+    }
+
+    .hero h1 span {
+      color: #55c8e8;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+      color: #b9c6d8;
+      font-size: 17px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 12px 25px;
+      background: #1599bd;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 65px 8%;
+    }
+
+    .section-title {
+      color: #55c8e8;
+      font-size: 28px;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #26364e;
+      padding-bottom: 10px;
+    }
+
+    .about p {
+      color: #c2ccda;
+      max-width: 900px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #142239;
+      border: 1px solid #293c57;
+      border-radius: 12px;
+      padding: 23px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #55c8e8;
+    }
+
+    .card h3 {
+      color: #55c8e8;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #c2ccda;
+      font-size: 15px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #19334b;
+      color: #8ce1f5;
+      padding: 9px 15px;
+      margin: 6px;
+      border-radius: 6px;
+      border: 1px solid #31516b;
+    }
+
+    .education p, .contact p {
+      color: #c2ccda;
+      margin: 8px 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111c30;
+      color: #9eafc4;
+      border-top: 1px solid #26364e;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
+
+      .hero {
+        padding: 65px 6%;
+      }
+
+      section {
+        padding: 45px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">AA | Engineering</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="tag">ENGINEERING PORTFOLIO</div>
+    <h1>Ahmed <span>Abdulqawi</span></h1>
+    <p>
+      Mechatronics Engineering Student | Interested in Robotics,
+      Electronics, Programming and Intelligent Systems.
+    </p>
+    <a class="button" href="#projects">Explore My Projects</a>
+  </div>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+      I am a Mechatronics Engineering student at Taiz University
+      in Yemen. I am interested in engineering, robotics,
+      electronics and software development.
+      <br><br>
+      My academic journey has been affected by the difficult
+      circumstances and war in Taiz. I successfully completed
+      two academic years and progressed to the third year.
+      Despite interruptions to my university studies and
+      internet access, I continue to develop my knowledge
+      through independent learning and personal projects.
+      <br><br>
+      My ambition is to develop useful engineering solutions
+      and contribute to the progress of my community.
+    </p>
+  </section>
+
+  <section class="education" id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="card">
+      <h3>Taiz University</h3>
+      <p>Faculty of Engineering and Information Technology</p>
+      <p>Department: Mechatronics Engineering</p>
+      <p>Completed two academic years; progressed to the third year.</p>
+    </div>
+
+    <br>
+
+    <div class="card">
+      <h3>Al-Noor School</h3>
+      <p>Taiz, Yemen | 2022–2023</p>
+      <p>Scientific Section</p>
+      <p>High School Average: 81.13%</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects & Practical Work</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>MATLAB Simulations</h3>
+        <p>
+          Personal engineering simulation projects using MATLAB
+          to explore engineering concepts and solve technical problems.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>NI Multisim</h3>
+        <p>
+          Electrical circuit design and simulation, including
+          electronics and advanced circuit exercises.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Administrative Application</h3>
+        <p>
+          Personal application development using Android Studio
+          and Flutter, with an interest in organizing information
+          and managing activities for individuals and institutions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+      <span>MATLAB</span>
+      <span>NI Multisim</span>
+      <span>AutoCAD</span>
+      <span>Android Studio</span>
+      <span>Flutter</span>
+      <span>Basic Programming</span>
+      <span>Electrical Circuits</span>
+      <span>Electronics</span>
+      <span>Engineering Mathematics</span>
+      <span>Problem Solving</span>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Courses & Languages</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>English Courses</h3>
+        <p>
+          Completed six English language institute certificates.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Languages</h3>
+        <p>Arabic: Native</p>
+        <p>English: Good understanding, reading and communication.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Contact & Links</h2>
+    <p>Location: Taiz, Yemen</p>
+    <p>GitHub:
+      <a href="https://github.com/Ahmed20042005"
+         style="color:#55c8e8">
+        github.com/Ahmed20042005
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Ahmed Abdulqawi | Engineering Portfolio</p>
+    <p>Learning, Building and Creating for a Better Future.</p>
+  </footer>
+
+</body>
+</html>
